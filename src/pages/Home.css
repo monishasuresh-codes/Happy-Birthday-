@@ -1,0 +1,356 @@
+
+/* =================================
+   HOME PAGE - MAIN BACKGROUND
+================================= */
+
+.home-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+  background:
+    radial-gradient(
+      circle at 75% 45%,
+      rgba(217, 169, 40, 0.09),
+      transparent 38%
+    ),
+    #171714;
+  color: #f5ebd5;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+}
+
+/* =================================
+   NAVBAR
+================================= */
+
+.navbar {
+  width: 100%;
+  padding: 25px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 2;
+}
+
+.navbar a {
+  color: #d9a928;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-style: italic;
+  letter-spacing: 0.5px;
+}
+
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero-section {
+  flex: 1;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 35px 8% 45px;
+
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 35px;
+}
+
+/* =================================
+   HERO TEXT
+================================= */
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.welcome-text {
+  color: #d9a928;
+  font-size: 11px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.hero-content h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(55px, 6.5vw, 88px);
+  font-weight: normal;
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin: 0 0 22px;
+  color: #f5ebd5;
+}
+
+.hero-content h1 span {
+  color: #d9a928;
+  font-style: italic;
+}
+
+.subtitle {
+  color: #c9bd9e;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.9;
+  max-width: 420px;
+  margin-bottom: 35px;
+}
+
+/* =================================
+   ENTER BUTTON
+================================= */
+
+.enter-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 32px;
+
+  border: 1px solid #d9a928;
+  border-radius: 40px;
+
+  color: #f5ebd5;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+
+  transition: all 0.3s ease;
+}
+
+.enter-button:hover {
+  background: #d9a928;
+  color: #171714;
+  transform: translateY(-3px);
+}
+
+/* =================================
+   SUNFLOWER IMAGE
+================================= */
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.flower-sticker {
+  width: 100%;
+  max-width: 460px;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 15px 35px rgba(217, 169, 40, 0.12));
+  
+}
+
+
+
+/* =================================
+   FOOTER
+================================= */
+
+.home-footer {
+  text-align: center;
+  padding: 18px 15px 25px;
+  color: #887e67;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+/* =================================
+   TABLET RESPONSIVE
+================================= */
+
+@media (max-width: 900px) {
+  .navbar {
+    padding: 22px 6%;
+  }
+
+  .hero-section {
+    padding: 30px 6%;
+    gap: 15px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(48px, 7vw, 65px);
+  }
+
+  .flower-sticker {
+    max-width: 340px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 600px) {
+
+  .home-page {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+
+  /* Navbar */
+  .navbar {
+    padding: 24px 7%;
+    justify-content: center;
+  }
+
+  .navbar a {
+    font-size: 21px;
+  }
+
+  /* Hero section */
+  .hero-section {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    text-align: center;
+    padding: 35px 22px 25px;
+    gap: 0;
+  }
+
+  /* Text content */
+  .hero-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    order: 1;
+  }
+
+  .welcome-text {
+    font-size: 9px;
+    letter-spacing: 3.5px;
+    margin-bottom: 22px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(43px, 11vw, 58px);
+    line-height: 1.15;
+    letter-spacing: -1px;
+    margin-bottom: 22px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    line-height: 1.9;
+    max-width: 300px;
+    margin-bottom: 0;
+  }
+
+  /* Sunflower */
+  .hero-image {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    order: 2;
+    margin-top: 30px;
+    margin-bottom: 25px;
+  }
+
+  .flower-sticker {
+    width: min(78vw, 300px);
+    max-width: 300px;
+    height: auto;
+  }
+
+  /* Button below sunflower */
+  .enter-button {
+    order: 3;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 36px;
+    font-size: 13px;
+    margin-top: 5px;
+  }
+
+  /* Footer */
+  .home-footer {
+    margin-top: auto;
+    padding: 22px 12px 25px;
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+}
+
+/* Very small phones */
+@media (max-width: 380px) {
+
+  .hero-section {
+    padding: 25px 18px 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .hero-image {
+    margin-top: 24px;
+    margin-bottom: 20px;
+  }
+
+  .flower-sticker {
+    width: 72vw;
+  }
+}
+
+
+/* =================================
+   SMALL MOBILE SCREENS
+================================= */
+
+@media (max-width: 380px) {
+
+  .navbar {
+    padding: 18px 5%;
+  }
+
+  .hero-section {
+    padding: 15px 18px 5px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+    max-width: 280px;
+  }
+
+  .flower-sticker {
+    width: 68vw;
+  }
+
+  .home-footer {
+    font-size: 7px;
+    letter-spacing: 1.5px;
+  }
+}
+

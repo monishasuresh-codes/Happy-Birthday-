@@ -1,0 +1,145 @@
+
+/* Main garden page */
+.garden-page {
+  min-height: 100vh;
+  background: #171714;
+  color: #f5ebd5;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Header */
+.garden-header {
+  padding: 20px 8%;
+  position: relative;
+  z-index: 2;
+}
+
+.garden-logo {
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  color: #d9a928;
+  text-decoration: none;
+}
+
+/* Welcome section */
+.garden-welcome {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.garden-label {
+  color: #d9a928;
+  font-size: 11px;
+  letter-spacing: 4px;
+  margin-bottom: 25px;
+}
+
+.garden-welcome h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(45px, 7vw, 75px);
+  font-weight: normal;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+.garden-welcome h1 span {
+  color: #d9a928;
+  font-style: italic;
+}
+
+.garden-intro {
+  color: #c9bd9e;
+  line-height: 2;
+  margin-bottom: 35px;
+}
+
+/* Start button */
+.start-button {
+  text-decoration: none;
+  padding: 15px 35px;
+  border: 1px solid #d9a928;
+  border-radius: 30px;
+  color: #f5ebd5;
+  transition: 0.3s;
+}
+
+.start-button:hover {
+  background: #d9a928;
+  color: #171714;
+}
+
+/* Footer */
+.garden-footer {
+  text-align: center;
+  padding: 15px;
+  color: #887e67;
+  font-size: 10px;
+  letter-spacing: 3px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Center sunflower */
+/* Giant center sunflower */
+.garden-flower {
+  position: absolute;
+  width: 75vw;
+  height: 75vw;
+  max-width: 900px;
+  max-height: 900px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: contain;
+  opacity: 0.18;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Mobile */
+@media (max-width: 650px) {
+  .garden-flower {
+    width: 110vw;
+    height: 110vw;
+    max-width: none;
+    max-height: none;
+    opacity: 0.16;
+  }
+}
+
+/* Mobile responsive design */
+@media (max-width: 650px) {
+  .garden-header {
+    padding: 18px 6%;
+  }
+
+  .garden-welcome {
+    padding: 40px 25px;
+  }
+
+  .garden-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+  }
+
+  .garden-welcome h1 {
+    font-size: clamp(38px, 11vw, 55px);
+  }
+
+  .garden-intro {
+    font-size: 14px;
+  }
+
+  
+}

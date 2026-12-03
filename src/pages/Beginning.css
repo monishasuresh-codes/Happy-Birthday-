@@ -1,0 +1,686 @@
+
+/* =====================================
+   PAGE BACKGROUND
+===================================== */
+
+.beginning-page {
+  min-height: 100vh;
+  min-height: 100svh;
+  position: relative;
+  isolation: isolate;
+  background:
+    radial-gradient(circle at 15% 20%, rgba(217,169,40,0.07), transparent 25%),
+    radial-gradient(circle at 85% 70%, rgba(108,191,106,0.04), transparent 25%),
+    #171714;
+  color: #f5ebd5;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* =====================================
+   SCATTERED SUNFLOWERS
+===================================== */
+
+.sunflower-scatter {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.scatter {
+  position: absolute;
+  height: auto;
+  object-fit: contain;
+  opacity: 0.2;
+  filter: drop-shadow(0 5px 15px rgba(217,169,40,0.12));
+}
+
+.flower-a {
+  width: 105px;
+  top: 5%;
+  left: 3%;
+  transform: rotate(-22deg);
+}
+
+.flower-b {
+  width: 75px;
+  top: 12%;
+  right: 5%;
+  transform: rotate(18deg);
+}
+
+.flower-c {
+  width: 65px;
+  top: 29%;
+  left: 8%;
+  transform: rotate(12deg);
+}
+
+.flower-d {
+  width: 100px;
+  top: 38%;
+  right: 3%;
+  transform: rotate(-16deg);
+}
+
+.flower-e {
+  width: 80px;
+  top: 52%;
+  left: 2%;
+  transform: rotate(25deg);
+}
+
+.flower-f {
+  width: 65px;
+  top: 62%;
+  right: 8%;
+  transform: rotate(-12deg);
+}
+
+.flower-g {
+  width: 95px;
+  top: 74%;
+  left: 5%;
+  transform: rotate(-18deg);
+}
+
+.flower-h {
+  width: 75px;
+  top: 82%;
+  right: 3%;
+  transform: rotate(20deg);
+}
+
+.flower-i {
+  width: 55px;
+  top: 91%;
+  left: 35%;
+  transform: rotate(15deg);
+}
+
+.flower-j {
+  width: 60px;
+  top: 22%;
+  left: 78%;
+  transform: rotate(-25deg);
+}
+
+/* =====================================
+   HEADER
+===================================== */
+
+.beginning-header {
+  width: 100%;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.beginning-logo {
+  color: #d9a928;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  text-decoration: none;
+}
+
+.beginning-number {
+  color: #887e67;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+/* =====================================
+   MAIN CONTENT
+===================================== */
+
+.beginning-content {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 85px 30px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.beginning-label {
+  color: #d9a928;
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-bottom: 35px;
+  text-transform: uppercase;
+}
+
+.beginning-content > h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(50px, 7vw, 82px);
+  line-height: 1.16;
+  font-weight: normal;
+  letter-spacing: -1.5px;
+  margin-bottom: 38px;
+  color: #f5ebd5;
+}
+
+.beginning-content h1 span {
+  color: #e2b944;
+  font-style: italic;
+}
+
+/* =====================================
+   DECORATIVE DIVIDER
+===================================== */
+
+.beginning-divider {
+  width: 65px;
+  height: 1px;
+  background: #d9a928;
+  margin: 50px auto;
+  position: relative;
+}
+
+.beginning-divider::before,
+.beginning-divider::after {
+  content: "✦";
+  position: absolute;
+  color: #d9a928;
+  font-size: 10px;
+  top: -7px;
+}
+
+.beginning-divider::before {
+  left: -17px;
+}
+
+.beginning-divider::after {
+  right: -17px;
+}
+
+/* =====================================
+   MEMORY TEXT
+===================================== */
+
+.memory-section {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.memory-section p {
+  color: #c9bd9e;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  line-height: 2.15;
+  margin-bottom: 30px;
+  letter-spacing: 0.2px;
+}
+
+.memory-section p:first-child {
+  color: #e5d8bb;
+}
+
+.memory-section h2 {
+  color: #e2b944;
+  font-family: Georgia, serif;
+  font-size: 29px;
+  font-weight: normal;
+  font-style: italic;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+/* =====================================
+   CHENNAI MEMORY CARD
+===================================== */
+
+.chennai-section {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 760px;
+  margin: 45px auto;
+  padding: 20px;
+}
+
+.journey-card {
+  position: relative;
+  padding: 55px 50px 40px;
+  text-align: center;
+  background: linear-gradient(145deg, #17251d, #101a15);
+  border: 1px solid rgba(200, 154, 91, 0.65);
+  outline: 1px solid rgba(200, 154, 91, 0.2);
+  outline-offset: 8px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+}
+
+.journey-number {
+  color: #c89a5b;
+  font-size: 10px;
+  letter-spacing: 4px;
+}
+
+.journey-card h2 {
+  color: #f7f3e9;
+  font-family: Georgia, serif;
+  font-size: 25px;
+  letter-spacing: 2px;
+  line-height: 1.5;
+  font-weight: normal;
+  margin: 22px 0 38px;
+}
+
+.journey-thought p {
+  color: #e8dfd0;
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-style: italic;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.journey-divider {
+  color: #c89a5b;
+  font-size: 13px;
+  letter-spacing: 3px;
+  margin: 30px 0;
+}
+
+.journey-text {
+  color: #ded8cc;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  line-height: 2;
+  margin: 20px auto;
+  max-width: 520px;
+}
+
+.journey-highlight {
+  color: #e8c994;
+  font-family: Georgia, serif;
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.8;
+  max-width: 560px;
+  margin: 38px auto;
+}
+
+.journey-found {
+  margin: 40px auto 20px;
+}
+
+.journey-found h3 {
+  color: #f7f3e9;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-weight: normal;
+  margin: 7px 0;
+}
+
+.journey-found .gold-text {
+  color: #e4b66f;
+  font-size: 40px;
+  font-style: italic;
+}
+
+.journey-found p {
+  color: #d8d2c5;
+  font-family: Georgia, serif;
+  font-size: 15px;
+  line-height: 1.9;
+  max-width: 450px;
+  margin: 18px auto;
+}
+
+.journey-flower {
+  display: block;
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+  margin: 25px auto;
+  filter: drop-shadow(0 0 10px rgba(200, 154, 91, 0.3));
+}
+
+.journey-footer-quote {
+  color: #e8c994;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.9;
+  max-width: 520px;
+  margin: 25px auto 0;
+  padding-top: 22px;
+  border-top: 1px dashed rgba(200, 154, 91, 0.45);
+}
+
+/* =====================================
+   ENDING
+===================================== */
+
+.beginning-ending {
+  max-width: 600px;
+  margin: 45px auto 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.beginning-ending img {
+  width: 85px;
+  height: auto;
+  opacity: 0.85;
+}
+
+.beginning-ending p {
+  color: #e2b944;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.9;
+  max-width: 520px;
+}
+
+/* =====================================
+   FOOTER NAVIGATION BUTTONS
+===================================== */
+
+.beginning-footer {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 850px;
+  margin: 20px auto 0;
+  padding: 15px 20px 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  border-top: 1px solid rgba(200, 154, 91, 0.25);
+}
+
+.footer-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 20px;
+  color: #e8d6b7;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 1px;
+  border: 1px solid rgba(200, 154, 91, 0.55);
+  background: rgba(200, 154, 91, 0.06);
+  transition: all 0.3s ease;
+}
+
+.footer-nav-btn span {
+  color: #d5a45e;
+  font-size: 19px;
+  transition: transform 0.3s ease;
+}
+
+.footer-nav-btn:hover {
+  background: rgba(200, 154, 91, 0.16);
+  border-color: #d5a45e;
+  color: #fff1d5;
+  box-shadow: 0 5px 20px rgba(200, 154, 91, 0.12);
+}
+
+.back-btn:hover span {
+  transform: translateX(-4px);
+}
+
+.next-btn:hover span {
+  transform: translateX(4px);
+}
+
+/* =====================================
+   MOBILE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+  .beginning-header {
+    padding: 21px 6%;
+  }
+
+  .beginning-logo {
+    font-size: 18px;
+  }
+
+  .beginning-number {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .beginning-content {
+    padding: 65px 23px 50px;
+  }
+
+  .beginning-label {
+    font-size: 9px;
+    letter-spacing: 3px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .beginning-content > h1 {
+    font-size: clamp(42px, 11vw, 57px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 35px;
+  }
+
+  .beginning-divider {
+    margin: 40px auto;
+  }
+
+  .memory-section p {
+    font-size: 15px;
+    line-height: 2.1;
+    margin-bottom: 25px;
+  }
+
+  .memory-section h2 {
+    font-size: 24px;
+    line-height: 1.5;
+  }
+
+  /* Chennai memory card */
+
+  .chennai-section {
+    margin: 30px auto;
+    padding: 15px;
+  }
+
+  .journey-card {
+    padding: 40px 20px 30px;
+    outline-offset: 5px;
+  }
+
+  .journey-card h2 {
+    font-size: 19px;
+    margin: 18px 0 28px;
+  }
+
+  .journey-thought p {
+    font-size: 17px;
+  }
+
+  .journey-divider {
+    margin: 23px 0;
+  }
+
+  .journey-text {
+    font-size: 14px;
+    line-height: 2;
+    margin: 16px auto;
+  }
+
+  .journey-highlight {
+    font-size: 17px;
+    margin: 28px auto;
+  }
+
+  .journey-found {
+    margin: 30px auto 15px;
+  }
+
+  .journey-found h3 {
+    font-size: 19px;
+  }
+
+  .journey-found .gold-text {
+    font-size: 34px;
+  }
+
+  .journey-found p {
+    font-size: 14px;
+  }
+
+  .journey-flower {
+    width: 65px;
+    height: 65px;
+    margin: 18px auto;
+  }
+
+  .journey-footer-quote {
+    font-size: 14px;
+    margin-top: 18px;
+    padding-top: 17px;
+  }
+
+  /* Ending */
+
+  .beginning-ending {
+    margin: 35px auto 5px;
+    gap: 15px;
+    padding: 0 20px;
+  }
+
+  .beginning-ending img {
+    width: 65px;
+  }
+
+  .beginning-ending p {
+    font-size: 17px;
+    line-height: 1.9;
+  }
+
+  /* Footer */
+
+  .beginning-footer {
+    margin-top: 10px;
+    padding: 10px 8px 8px;
+    gap: 10px;
+  }
+
+  .footer-nav-btn {
+    padding: 9px 12px;
+    border-radius: 10px;
+    font-size: 12px;
+    gap: 7px;
+    letter-spacing: 0.5px;
+  }
+
+  .footer-nav-btn span {
+    font-size: 16px;
+  }
+
+  /* Scattered flowers */
+
+  .scatter {
+    opacity: 0.16;
+  }
+
+  .flower-a {
+    width: 65px;
+    top: 4%;
+    left: -10px;
+  }
+
+  .flower-b {
+    width: 52px;
+    top: 11%;
+    right: -8px;
+  }
+
+  .flower-c {
+    width: 48px;
+    top: 28%;
+    left: -12px;
+  }
+
+  .flower-d {
+    width: 65px;
+    top: 39%;
+    right: -13px;
+  }
+
+  .flower-e {
+    width: 55px;
+    top: 52%;
+    left: -12px;
+  }
+
+  .flower-f {
+    width: 48px;
+    top: 64%;
+    right: -8px;
+  }
+
+  .flower-g {
+    width: 60px;
+    top: 75%;
+    left: -12px;
+  }
+
+  .flower-h {
+    width: 55px;
+    top: 85%;
+    right: -12px;
+  }
+
+  .flower-i,
+  .flower-j {
+    width: 42px;
+  }
+}
+
+/* =====================================
+   EXTRA SMALL PHONES
+===================================== */
+
+@media (max-width: 380px) {
+
+  .beginning-logo {
+    font-size: 16px;
+  }
+
+  .beginning-content {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .beginning-content > h1 {
+    font-size: 40px;
+  }
+
+  .journey-card {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .journey-card h2 {
+    font-size: 17px;
+  }
+
+  .footer-nav-btn {
+    padding: 8px 9px;
+    font-size: 11px;
+  }
+}

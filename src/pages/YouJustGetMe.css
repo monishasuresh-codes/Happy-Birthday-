@@ -1,0 +1,774 @@
+
+/* ========================================
+   MAIN PAGE
+======================================== */
+
+.you-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  background: #151513;
+  color: #f4ead8;
+  padding: 25px 5.5%;
+  font-family: Arial, sans-serif;
+}
+
+/* ========================================
+   HEADER
+======================================== */
+
+.you-header {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.you-logo {
+  color: #d9ad32;
+  font-family: Georgia, serif;
+  font-size: clamp(23px, 3vw, 36px);
+  font-style: italic;
+  text-decoration: none;
+}
+
+.you-page-number {
+  color: #a99b7b;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+/* ========================================
+   SCATTERED SUNFLOWERS
+======================================== */
+
+.you-flowers {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.you-flower {
+  position: absolute;
+  height: auto;
+  object-fit: contain;
+  opacity: 0.85;
+  filter: drop-shadow(0 2px 7px rgba(217, 173, 50, 0.15));
+}
+
+/* Flower 1 */
+
+.flower-one {
+  top: 170px;
+  left: 2%;
+  width: 48px;
+  transform: rotate(-22deg);
+}
+
+/* Flower 2 */
+
+.flower-two {
+  top: 390px;
+  right: 3%;
+  width: 68px;
+  transform: rotate(25deg);
+}
+
+/* Flower 3 */
+
+.flower-three {
+  top: 720px;
+  left: 5%;
+  width: 38px;
+  transform: rotate(15deg);
+}
+
+/* Flower 4 */
+
+.flower-four {
+  top: 1050px;
+  right: 2%;
+  width: 58px;
+  transform: rotate(-18deg);
+}
+
+/* Flower 5 */
+
+.flower-five {
+  top: 1430px;
+  left: 3%;
+  width: 65px;
+  transform: rotate(30deg);
+}
+
+/* Flower 6 */
+
+.flower-six {
+  top: 1850px;
+  right: 5%;
+  width: 43px;
+  transform: rotate(-25deg);
+}
+
+/* Extra decorative flowers */
+
+.you-content::before,
+.you-content::after {
+  content: "";
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  background-image: url("/images/sunflower2.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.you-content::before {
+  top: 550px;
+  right: 1%;
+  transform: rotate(20deg);
+}
+
+.you-content::after {
+  top: 1250px;
+  left: 1%;
+  transform: rotate(-20deg);
+}
+
+/* Keep all content above flowers */
+
+.you-content > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.you-content {
+  position: relative;
+  z-index: 2;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* ========================================
+   INTRO
+======================================== */
+
+.you-intro {
+  text-align: center;
+  padding: 110px 15px 100px;
+}
+
+.you-eyebrow {
+  color: #d9ad32;
+  font-size: 12px;
+  letter-spacing: 5px;
+  margin-bottom: 25px;
+}
+
+.you-intro h1 {
+  color: #f5ead8;
+  font-family: Georgia, serif;
+  font-size: clamp(48px, 8vw, 88px);
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0;
+}
+
+.you-intro h1 em {
+  color: #d9ad32;
+  font-weight: 400;
+}
+
+.you-intro-text {
+  color: #c8bda9;
+  font-size: 17px;
+  line-height: 1.9;
+  max-width: 500px;
+  margin: 30px auto 0;
+}
+
+.you-small-flower {
+  display: block;
+  color: #d9ad32;
+  font-size: 30px;
+  margin-top: 28px;
+}
+
+/* ========================================
+   MEMORY SECTIONS
+======================================== */
+
+.you-memory {
+  position: relative;
+  margin: 0 auto;
+  padding: 55px 15px;
+  max-width: 800px;
+}
+
+.you-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.you-section-heading .you-number {
+  color: #d9ad32;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.you-section-heading h2 {
+  color: #f0e4d0;
+  font-family: Georgia, serif;
+  font-size: clamp(25px, 4vw, 34px);
+  font-weight: 400;
+  font-style: italic;
+  margin: 0;
+}
+
+.you-section-heading img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  margin-left: auto;
+}
+
+.you-caption,
+.feeding-caption {
+  color: #d9ad32;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  font-style: italic;
+  margin: 10px 0 25px;
+}
+
+/* ========================================
+   PHOTO STYLING
+======================================== */
+
+.you-photo {
+  position: relative;
+  margin: 0;
+  padding: 9px;
+  background: #e9dfca;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+.you-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.you-photo figcaption {
+  color: #574b37;
+  font-family: Georgia, serif;
+  font-size: 12px;
+  font-style: italic;
+  text-align: center;
+  padding: 9px 3px 3px;
+}
+
+.photo-tilt-left {
+  transform: rotate(-2.5deg);
+}
+
+.photo-tilt-right {
+  transform: rotate(2.5deg);
+}
+
+/* ========================================
+   01 - LETTERS
+======================================== */
+
+.letter-gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  max-width: 620px;
+  margin: 35px auto 0;
+}
+
+.letter-gallery .you-photo {
+  aspect-ratio: 3 / 4;
+}
+
+.letter-gallery .you-photo img {
+  height: calc(100% - 32px);
+}
+
+/* ========================================
+   02 - DOODLES
+======================================== */
+
+.doodle-layout {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  align-items: center;
+  gap: 60px;
+  margin-top: 30px;
+}
+
+.doodle-words h3,
+.biting-words h3 {
+  color: #d9ad32;
+  font-family: Georgia, serif;
+  font-size: clamp(27px, 4vw, 42px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.3;
+}
+
+.doodle-words p,
+.biting-words p {
+  color: #c8bda9;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.doodle-photo {
+  width: 100%;
+  max-width: 290px;
+  aspect-ratio: 3 / 4;
+  justify-self: center;
+}
+
+/* ========================================
+   03 - FORGOTTEN PLAN
+======================================== */
+
+.shop-photo {
+  max-width: 680px;
+  margin: 30px auto;
+  aspect-ratio: 16 / 9;
+  transform: rotate(-1deg);
+}
+
+.memory-highlight {
+  color: #f0e4d0;
+  font-family: Georgia, serif;
+  font-size: clamp(28px, 5vw, 43px);
+  font-weight: 400;
+  text-align: center;
+  margin: 35px 0 0;
+}
+
+.memory-highlight em {
+  color: #d9ad32;
+}
+
+/* ========================================
+   04 - BITING
+======================================== */
+
+.biting-layout {
+  display: grid;
+  grid-template-columns: 0.9fr 1fr;
+  align-items: center;
+  gap: 55px;
+  margin-top: 30px;
+}
+
+.biting-photo {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 3 / 4;
+  justify-self: center;
+}
+
+.biting-words h3 {
+  font-size: 65px;
+  margin: 0;
+}
+
+/* ========================================
+   05 - FEEDING VIDEOS
+======================================== */
+
+.feeding-memory {
+  padding-bottom: 90px;
+}
+
+.feeding-videos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: 30px;
+  max-width: 650px;
+  margin: 35px auto 0;
+}
+
+.feeding-video {
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  overflow: hidden;
+  background: #242116;
+  border: 1px solid rgba(217, 173, 50, 0.35);
+  padding: 7px;
+  border-radius: 4px;
+}
+
+.feeding-video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: transparent;
+}
+.feeding-video {
+  aspect-ratio: 9 / 9;
+  padding: 0;
+  overflow: hidden;
+}
+
+.video-side video {
+  max-height: none;
+}
+
+/* Mobile */
+
+@media (max-width: 650px) {
+  .feeding-videos {
+    gap: 15px;
+    max-width: 100%;
+  }
+
+  .feeding-video {
+    padding: 5px;
+  }
+}
+
+/* ========================================
+   ENDING
+======================================== */
+
+.you-ending {
+  text-align: center;
+  padding: 65px 15px 80px;
+  border-top: 1px solid rgba(217, 173, 50, 0.25);
+}
+
+.you-ending img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.you-ending-line {
+  color: #f4ead8;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 5vw, 48px);
+  line-height: 1.4;
+  margin: 0;
+}
+
+.you-ending-line em {
+  color: #d9ad32;
+  font-weight: 400;
+}
+
+.you-ending-subtitle {
+  color: #c8bda9;
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.you-footer {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 25px 10px;
+  border-top: 1px solid rgba(217, 173, 50, 0.25);
+  gap: 15px;
+}
+
+.you-nav-btn {
+  color: #e8dcc7;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.you-nav-btn:hover {
+  color: #d9ad32;
+}
+
+.you-nav-btn span {
+  color: #d9ad32;
+}
+
+.you-footer-note {
+  position: relative;
+  z-index: 3;
+  color: #827b6d;
+  font-size: 10px;
+  letter-spacing: 5px;
+  text-align: center;
+  margin: 25px 0 10px;
+}
+
+/* ========================================
+   TABLET & MOBILE
+======================================== */
+
+@media (max-width: 650px) {
+
+  .you-page {
+    padding: 20px 5%;
+  }
+
+  .you-intro {
+    padding: 90px 5px 65px;
+  }
+
+  .you-intro-text {
+    font-size: 15px;
+  }
+
+  .you-memory {
+    padding: 40px 5px;
+  }
+
+  .you-section-heading {
+    gap: 10px;
+  }
+
+  .you-section-heading h2 {
+    font-size: 25px;
+  }
+
+  .you-section-heading img {
+    width: 27px;
+    height: 27px;
+  }
+
+  .letter-gallery {
+    gap: 18px;
+  }
+
+  .doodle-layout,
+  .biting-layout {
+    gap: 25px;
+  }
+
+  .doodle-words h3,
+  .biting-words h3 {
+    font-size: 27px;
+  }
+
+  .doodle-words p,
+  .biting-words p {
+    font-size: 13px;
+  }
+
+  .biting-words h3 {
+    font-size: 48px;
+  }
+
+  .feeding-videos {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .feeding-video video,
+  .video-side video {
+    max-height: 430px;
+  }
+
+  .you-ending {
+    padding: 50px 5px 60px;
+  }
+
+  .you-footer {
+    flex-wrap: wrap;
+  }
+
+  .you-footer-note {
+    font-size: 8px;
+    letter-spacing: 3px;
+  }
+
+  /* Smaller scattered sunflowers */
+
+  .you-flower {
+    opacity: 0.75;
+  }
+
+  .flower-one {
+    top: 145px;
+    left: -9px;
+    width: 38px;
+  }
+
+  .flower-two {
+    top: 440px;
+    right: -10px;
+    width: 48px;
+  }
+
+  .flower-three {
+    top: 800px;
+    left: -7px;
+    width: 32px;
+  }
+
+  .flower-four {
+    top: 1160px;
+    right: -9px;
+    width: 42px;
+  }
+
+  .flower-five {
+    top: 1570px;
+    left: -10px;
+    width: 47px;
+  }
+
+  .flower-six {
+    top: 2050px;
+    right: -8px;
+    width: 35px;
+  }
+
+  .you-content::before {
+    top: 600px;
+    right: 0;
+    width: 28px;
+    height: 28px;
+  }
+
+  .you-content::after {
+    top: 1400px;
+    left: 0;
+    width: 28px;
+    height: 28px;
+  }
+}
+
+/* ========================================
+   SMALL PHONES
+======================================== */
+
+@media (max-width: 380px) {
+
+  .you-logo {
+    font-size: 22px;
+  }
+
+  .you-page-number {
+    font-size: 9px;
+    letter-spacing: 1px;
+  }
+
+  .you-section-heading h2 {
+    font-size: 21px;
+  }
+
+  .letter-gallery {
+    gap: 13px;
+  }
+
+  .you-photo {
+    padding: 6px;
+  }
+
+  .you-photo figcaption {
+    font-size: 10px;
+  }
+}
+.you-final-paragraph {
+  max-width: 620px;
+  margin: 35px auto 0;
+  color: #f4ead8;
+  font-family: Georgia, serif;
+  font-size: 17px;
+  line-height: 1.9;
+  text-align: center;
+  opacity: 0.9;
+}
+
+@media (max-width: 600px) {
+  .you-final-paragraph {
+    font-size: 15px;
+    line-height: 1.8;
+    padding: 0 12px;
+  }
+}
+.you-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.you-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 80px;
+  padding: 14px 2px;
+  border: 1px solid #d9ad32;
+  border-radius: 30px;
+  color: #f4ead8;
+  background: transparent;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.you-nav-btn:hover {
+  background: #d9ad32;
+  color: #151513;
+  transform: translateY(-3px);
+}
+
+.you-footer-note {
+  margin: 25px 0 15px;
+  color: #d9ad32;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .you-footer {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .you-nav-btn {
+    width: 20px;
+  }
+}
+.footer-button{
+    display: flex;
+    gap: 240px;
+    padding: 10px;
+}
