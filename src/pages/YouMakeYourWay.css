@@ -64,9 +64,9 @@
 }
 
 .flower-one {
-  top: 13%;
-  left: 2%;
-  width: 55px;
+  top: 10%;
+  left: 10%;
+  width: 85px;
   transform: rotate(-15deg);
 }
 
@@ -80,7 +80,7 @@
 .flower-three {
   top: 36%;
   left: 37%;
-  width: 53px;
+  width: 63px;
   transform: rotate(12deg);
 }
 
@@ -261,12 +261,7 @@
   aspect-ratio: 16 / 9;
   
 }
-.video-rotate{
-     transform: rotate(90deg);
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
+
 /* ================================
    OUTING SECTION
 ================================ */
