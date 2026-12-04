@@ -1,0 +1,339 @@
+
+/* =========================================
+   PAGE BASE
+========================================= */
+
+.daughter-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 0 6%;
+  background: #151513;
+  color: #f4ead8;
+  font-family: Georgia, serif;
+}
+
+.daughter-content {
+  position: relative;
+  z-index: 2;
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 45px 0 65px;
+}
+
+/* =========================================
+   SCATTERED SUNFLOWERS
+========================================= */
+
+.daughter-flowers {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.daughter-flower {
+  position: absolute;
+  height: auto;
+  object-fit: contain;
+  opacity: 0.75;
+}
+
+.daughter-flower.flower-one {
+  top: 9%;
+  left: 1%;
+  width: 58px;
+  transform: rotate(-20deg);
+}
+
+.daughter-flower.flower-two {
+  top: 23%;
+  right: 1%;
+  width: 48px;
+  transform: rotate(18deg);
+}
+
+.daughter-flower.flower-three {
+  top: 41%;
+  left: 0;
+  width: 52px;
+  transform: rotate(15deg);
+}
+
+.daughter-flower.flower-four {
+  top: 59%;
+  right: 0;
+  width: 62px;
+  transform: rotate(-18deg);
+}
+
+.daughter-flower.flower-five {
+  top: 76%;
+  left: 2%;
+  width: 45px;
+  transform: rotate(25deg);
+}
+
+.daughter-flower.flower-six {
+  top: 90%;
+  right: 2%;
+  width: 55px;
+  transform: rotate(-12deg);
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.daughter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #d9ad32;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 75px;
+}
+
+/* =========================================
+   INTRO
+========================================= */
+
+.daughter-intro {
+  text-align: center;
+  max-width: 760px;
+  margin: 30px auto 100px;
+}
+
+.daughter-small-title {
+  color: #d9ad32;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.daughter-intro h1 {
+  font-size: clamp(38px, 6vw, 64px);
+  font-weight: normal;
+  line-height: 1.2;
+  margin: 0 0 18px;
+}
+
+.daughter-intro-text {
+  color: #d9ad32;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.7;
+  margin: 0 auto;
+}
+
+.daughter-divider {
+  width: 65px;
+  height: 1px;
+  background: #d9ad32;
+  margin: 35px auto;
+}
+
+.daughter-intro-note {
+  font-size: 15px;
+  color: #c9bda9;
+  font-style: italic;
+}
+
+/* =========================================
+   CONTENT SECTIONS
+========================================= */
+
+.daughter-section {
+  max-width: 760px;
+  margin: 0 auto 90px;
+}
+
+.daughter-section-label {
+  color: #d9ad32;
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  margin-bottom: 22px;
+}
+
+.daughter-section h2 {
+  font-size: clamp(27px, 4vw, 38px);
+  font-weight: normal;
+  line-height: 1.35;
+  margin: 0 0 25px;
+}
+
+.daughter-section-body {
+  max-width: 700px;
+}
+
+.daughter-section-body p {
+  color: #d8cdbb;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 18px;
+}
+
+.daughter-second-section {
+  margin-bottom: 105px;
+}
+
+/* =========================================
+   ENDING
+========================================= */
+
+.daughter-ending {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 20px 0 55px;
+}
+
+.daughter-ending-line {
+  width: 65px;
+  height: 1px;
+  background: #d9ad32;
+  margin: 0 auto 35px;
+}
+
+.daughter-ending h2 {
+  color: #d9ad32;
+  font-size: clamp(30px, 5vw, 43px);
+  font-weight: normal;
+  font-style: italic;
+  margin: 0 0 10px;
+}
+
+.daughter-ending h3 {
+  color: #f4ead8;
+  font-size: clamp(23px, 4vw, 32px);
+  font-weight: normal;
+  font-style: italic;
+  margin: 0 0 25px;
+}
+
+.daughter-ending p {
+  color: #c9bda9;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.daughter-ending-flower {
+  width: 65px;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 20px;
+  margin-top: -5px;
+}
+
+/* =========================================
+   NAVIGATION
+========================================= */
+
+.daughter-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-top: 1px solid rgba(217, 173, 50, 0.25);
+  padding-top: 25px;
+  margin-top: 25px;
+}
+
+.daughter-navigation a {
+  color: #d9ad32;
+  text-decoration: none;
+  font-size: 13px;
+  transition: color 0.3s ease;
+}
+
+.daughter-navigation a:hover {
+  color: #f4ead8;
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .daughter-page {
+    padding: 0 7%;
+  }
+
+  .daughter-content {
+    padding-top: 30px;
+    padding-bottom: 45px;
+  }
+
+  .daughter-header {
+    margin-bottom: 55px;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  .daughter-intro {
+    margin-bottom: 75px;
+  }
+
+  .daughter-intro-text {
+    font-size: 15px;
+  }
+
+  .daughter-section {
+    margin-bottom: 20px;
+  }
+
+  .daughter-section-body p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .daughter-ending {
+    padding-bottom: 20px;
+  }
+
+  .daughter-navigation {
+    gap: 10px;
+  }
+
+  .daughter-navigation a {
+    font-size: 11px;
+  }
+
+  .daughter-flower {
+    opacity: 0.55;
+  }
+
+  .daughter-flower.flower-one {
+    width: 35px;
+    left: -5px;
+  }
+
+  .daughter-flower.flower-two {
+    width: 32px;
+    right: -5px;
+  }
+
+  .daughter-flower.flower-three {
+    width: 35px;
+    left: -8px;
+  }
+
+  .daughter-flower.flower-four {
+    width: 38px;
+    right: -8px;
+  }
+
+  .daughter-flower.flower-five {
+    width: 30px;
+    left: 0;
+  }
+
+  .daughter-flower.flower-six {
+    width: 35px;
+    right: 0;
+  }
+}
