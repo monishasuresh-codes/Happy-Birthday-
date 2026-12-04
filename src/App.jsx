@@ -13,6 +13,8 @@ import YouMakeYourWay from "./pages/YouMakeYourWay";
 import YouListenToAllMyBlablabla from "./pages/YouListenToAllMyBlablabla";
 
 import ScrollToTop from "./components/ScrollToTop";
+import SomewhereBetweenEveryGoodbyeAndHello from "./pages/SomewhereBetweenEveryGoodbyeAndHello";
+import IDontThinkYoullEverKnow from "./pages/IDontThinkYoullEverKnow";
 
 function App() {
   const location = useLocation();
@@ -42,16 +44,37 @@ function App() {
       },
     },
 
-    "/you-make-your-way": {
-      previous: {
-        path: "/you-listen-to-all-my-blablabla",
-        label: "Previous Memory",
-      },
-      next: {
-        path: "/garden",
-        label: "Back to Garden",
-      },
-    },
+ "/you-make-your-way": {
+  previous: {
+    path: "/you-listen-to-all-my-blablabla",
+    label: "Previous Memory",
+  },
+  next: {
+    path: "/somewhere-between-every-goodbye-and-hello",
+    label: "Next Memory",
+  },
+},
+
+"/somewhere-between-every-goodbye-and-hello": {
+  previous: {
+    path: "/you-make-your-way",
+    label: "Previous Memory",
+  },
+  next: {
+    path: "/i-dont-think-youll-ever-know",
+    label: "Final Memory",
+  },
+},
+"/i-dont-think-youll-ever-know": {
+  previous: {
+    path: "/somewhere-between-every-goodbye-and-hello",
+    label: "Previous Memory",
+  },
+  next: {
+    path: "/garden",
+    label: "Back to Garden",
+  },
+},
   };
 
   const currentNavigation = navigation[location.pathname];
@@ -76,6 +99,15 @@ function App() {
           path="/you-make-your-way"
           element={<YouMakeYourWay />}
         />
+        <Route
+  path="/somewhere-between-every-goodbye-and-hello"
+  element={<SomewhereBetweenEveryGoodbyeAndHello />}
+  
+/>
+<Route
+  path="/i-dont-think-youll-ever-know"
+  element={<IDontThinkYoullEverKnow />}
+/>
       </Routes>
 
       {currentNavigation && (

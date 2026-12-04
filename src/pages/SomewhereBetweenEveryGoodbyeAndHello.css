@@ -1,0 +1,453 @@
+
+/* =========================================
+   PAGE BASE
+========================================= */
+
+.goodbye-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 0 6%;
+  background: #151513;
+  color: #f4ead8;
+  font-family: Georgia, serif;
+}
+
+.goodbye-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   SUNFLOWER DECORATIONS
+========================================= */
+
+.goodbye-flowers {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.goodbye-flower {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  opacity: 0.75;
+}
+
+.goodbye-flower.flower-one {
+  top: 15%;
+  left: -22px;
+  width: 85px;
+  transform: rotate(-18deg);
+}
+
+.goodbye-flower.flower-two {
+  top: 37%;
+  right: -25px;
+  width: 90px;
+  transform: rotate(18deg);
+}
+
+.goodbye-flower.flower-three {
+  top: 58%;
+  left: -28px;
+  width: 78px;
+  transform: rotate(15deg);
+}
+
+.goodbye-flower.flower-four {
+  top: 78%;
+  right: -20px;
+  width: 85px;
+  transform: rotate(-15deg);
+}
+
+.goodbye-flower.flower-five {
+  bottom: 3%;
+  left: 18%;
+  width: 55px;
+  opacity: 0.45;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.goodbye-header {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(217, 173, 50, 0.25);
+}
+
+.goodbye-logo {
+  color: #f4ead8;
+  text-decoration: none;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+}
+
+.goodbye-page-number {
+  color: #d9ad32;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   INTRO
+========================================= */
+
+.goodbye-intro {
+  position: relative;
+  text-align: center;
+  padding: 65px 0 55px;
+}
+
+.goodbye-eyebrow {
+  color: #d9ad32;
+  font-size: 11px;
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+.goodbye-intro h1 {
+  color: #f4ead8;
+  font-size: clamp(38px, 6vw, 64px);
+  line-height: 1.13;
+  font-weight: 400;
+  margin: 0;
+}
+
+.goodbye-intro h1 em {
+  color: #d9ad32;
+  font-weight: 400;
+}
+
+.goodbye-intro-line {
+  margin: 25px 0 0;
+  color: #d9ad32;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.8;
+}
+
+.goodbye-star {
+  display: block;
+  margin-top: 24px;
+  color: #d9ad32;
+  font-size: 23px;
+}
+
+/* =========================================
+   COMMON SECTION STYLES
+========================================= */
+
+.goodbye-section {
+  position: relative;
+  margin: 0 auto;
+  padding: 38px 0;
+}
+
+.goodbye-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 28px;
+}
+
+.goodbye-number {
+  color: #d9ad32;
+  font-size: 15px;
+  letter-spacing: 2px;
+}
+
+.goodbye-section-heading h2 {
+  color: #f4ead8;
+  font-size: 24px;
+  font-style: italic;
+  font-weight: 400;
+  margin: 0;
+}
+
+/* =========================================
+   SECTION 01 - THE THINGS I NEVER SAY
+========================================= */
+
+.goodbye-first-section {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.goodbye-first-content {
+  max-width: 700px;
+  margin-left: 45px;
+}
+
+.goodbye-first-content h3 {
+  max-width: 570px;
+  color: #d9ad32;
+  font-size: 29px;
+  line-height: 1.4;
+  font-style: italic;
+  font-weight: 400;
+  margin: 0 0 22px;
+}
+
+.goodbye-first-content p {
+  color: #f4ead8;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 15px;
+}
+
+.goodbye-flower-divider {
+  display: flex;
+  justify-content: flex-end;
+  margin: 15px 35px 0 0;
+}
+
+.goodbye-flower-divider img {
+  width: 55px;
+  height: 55px;
+  object-fit: contain;
+}
+
+/* =========================================
+   SECTION 02 - THE JOURNEY BACK
+========================================= */
+
+.goodbye-journey-section {
+  max-width: 820px;
+  margin: 0 auto;
+  padding-top: 35px;
+}
+
+.goodbye-journey-heading {
+  max-width: 680px;
+  margin: 0 0 25px 45px;
+  color: #d9ad32;
+  font-size: 29px;
+  line-height: 1.4;
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* VIDEO */
+
+.goodbye-video {
+  width: 60%;
+  max-width: 760px;
+  margin: 0 auto 30px;
+  overflow: hidden;
+  border-radius: 13px;
+  background: #25231e;
+  border: 1px solid rgba(217, 173, 50, 0.22);
+}
+
+.goodbye-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 520px;
+  aspect-ratio: 9/16;
+  object-fit: contain;
+  background: #111;
+}
+
+/* JOURNEY TEXT */
+
+.goodbye-journey-text {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 8px;
+}
+
+.goodbye-journey-text p {
+  color: #f4ead8;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0 0 17px;
+}
+
+.goodbye-journey-text .goodbye-journey-opening {
+  color: #d9ad32;
+  font-size: 19px;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.goodbye-journey-text .goodbye-journey-ending {
+  color: #d9ad32;
+  text-align: center;
+  font-style: italic;
+  margin-top: 27px;
+}
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.goodbye-ending {
+  max-width: 760px;
+  margin: 35px auto 0;
+  padding: 50px 20px 65px;
+  text-align: center;
+}
+
+.goodbye-ending img {
+  width: 65px;
+  height: 65px;
+  object-fit: contain;
+  margin-bottom: 15px;
+}
+
+.goodbye-ending h2 {
+  color: #d9ad32;
+  font-size: clamp(27px, 4vw, 38px);
+  line-height: 1.45;
+  font-style: italic;
+  font-weight: 400;
+  margin: 0 0 20px;
+}
+
+.goodbye-ending p {
+  max-width: 590px;
+  margin: 0 auto;
+  color: #f4ead8;
+  font-size: 16px;
+  font-style: italic;
+  line-height: 1.9;
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .goodbye-page {
+    padding: 0 5%;
+  }
+
+  .goodbye-header {
+    padding: 22px 0 16px;
+  }
+
+  .goodbye-logo {
+    font-size: 15px;
+  }
+
+  .goodbye-intro {
+    padding: 50px 0 38px;
+  }
+
+  .goodbye-intro h1 {
+    font-size: clamp(34px, 9vw, 48px);
+  }
+
+  .goodbye-intro-line {
+    font-size: 14px;
+  }
+
+  .goodbye-section {
+    padding: 28px 0;
+  }
+
+  .goodbye-section-heading {
+    gap: 11px;
+    margin-bottom: 22px;
+  }
+
+  .goodbye-section-heading h2 {
+    font-size: 21px;
+  }
+
+  .goodbye-first-content {
+    margin-left: 10px;
+  }
+
+  .goodbye-first-content h3,
+  .goodbye-journey-heading {
+    font-size: 24px;
+  }
+
+  .goodbye-journey-heading {
+    margin-left: 10px;
+  }
+
+  .goodbye-first-content p,
+  .goodbye-journey-text p {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .goodbye-video {
+    margin-bottom: 23px;
+    border-radius: 10px;
+  }
+
+  .goodbye-journey-text {
+    padding: 0 5px;
+  }
+
+  .goodbye-ending {
+    padding: 38px 8px 50px;
+  }
+
+  .goodbye-ending h2 {
+    font-size: 28px;
+  }
+
+  .goodbye-ending p {
+    font-size: 15px;
+  }
+
+  .goodbye-flower {
+    width: 55px;
+  }
+
+  .goodbye-flower.flower-one {
+    width: 60px;
+  }
+
+  .goodbye-flower.flower-two {
+    width: 65px;
+  }
+
+  .goodbye-flower.flower-three {
+    width: 55px;
+  }
+
+  .goodbye-flower.flower-four {
+    width: 60px;
+  }
+}
+
+@media (max-width: 400px) {
+
+  .goodbye-intro h1 {
+    font-size: 33px;
+  }
+
+  .goodbye-section-heading h2 {
+    font-size: 19px;
+  }
+
+  .goodbye-first-content h3,
+  .goodbye-journey-heading {
+    font-size: 22px;
+  }
+}
