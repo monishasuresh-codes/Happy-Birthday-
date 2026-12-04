@@ -62,7 +62,7 @@ function IDontThinkYoullEverKnow() {
             <br/>
 
                       <div className="final-section-heading">
-            <h5>Maybe you don't notice it, but your absence <br/>has a way of making ordinary days <br/>feel a little different. ♡</h5>
+            <h5>Maybe you don't notice it, but your  <br/> absence has a way of making  <br/> ordinary days feel a little different. ♡</h5>
           </div>
 
           </div>
@@ -144,13 +144,11 @@ function IDontThinkYoullEverKnow() {
             alt=""
           />
 
-          <h2>No matter where life takes us...</h2>
+          <h2>No matter <br/>where life takes us...</h2>
 
-          <h3>I'm just one call away. ♡</h3>
+          <h3>I'm just one call away. </h3>
 
-          <p>
-            Some things may change, but I hope this never does.
-          </p>
+       
 
         
         </section>
