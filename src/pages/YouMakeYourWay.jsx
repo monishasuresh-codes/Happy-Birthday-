@@ -1,14 +1,23 @@
 
 import React from "react";
-import { Link } from "react-router-dom";
 import "./YouMakeYourWay.css";
 
 const sunflower = "/images/sunflower2.png";
 
+function MemoryVideo({ src, className = "" }) {
+  return (
+    <div className={`way-video ${className}`}>
+      <video controls playsInline preload="metadata">
+        <source src={src} type="video/mp4" />
+        Your browser does not support video.
+      </video>
+    </div>
+  );
+}
+
 function YouMakeYourWay() {
   return (
     <main className="way-page">
-
       {/* Scattered sunflowers */}
       <div className="way-flowers" aria-hidden="true">
         <img src={sunflower} className="way-flower flower-one" alt="" />
@@ -16,14 +25,10 @@ function YouMakeYourWay() {
         <img src={sunflower} className="way-flower flower-three" alt="" />
         <img src={sunflower} className="way-flower flower-four" alt="" />
         <img src={sunflower} className="way-flower flower-five" alt="" />
-        
         <img src={sunflower} className="way-flower flower-seven" alt="" />
       </div>
 
-      
-
       <div className="way-content">
-
         {/* INTRO */}
         <section className="way-intro">
           <p className="way-eyebrow">
@@ -43,15 +48,11 @@ function YouMakeYourWay() {
           <p className="way-intro-highlight">
             It's how excited you are to be with me.
           </p>
-
         </section>
 
         {/* 01 - VIDEO LEFT, WORDING RIGHT */}
         <section className="way-memory video-left">
-           
-
           <div className="way-memory-text">
-            
             <div className="way-section-heading">
               <h2>All the way to me</h2>
             </div>
@@ -62,22 +63,19 @@ function YouMakeYourWay() {
 
             <p className="way-caption">
               You travel all alone just to come and see me.
-              <br/>I hope you know I too excited to meet you as much you do.
+              <br />
+              I hope you know I'm just as excited to meet you as you are.
             </p>
           </div>
 
-          <div className="way-video portrait-video">
-            <video controls playsInline preload="metadata">
-              <source src="/images/video3.mp4" type="video/mp4" />
-              Your browser does not support video.
-            </video>
-          </div>
-
+          <MemoryVideo
+            src="/images/video3.mp4"
+            className="portrait-video"
+          />
         </section>
 
         {/* 02 - WORDING LEFT, VIDEO RIGHT */}
         <section className="way-memory video-right">
-
           <div className="way-memory-text">
             <div className="way-section-heading">
               <h2>A little longer?</h2>
@@ -93,18 +91,14 @@ function YouMakeYourWay() {
             </p>
           </div>
 
-          <div className="way-video portrait-video">
-            <video controls playsInline preload="metadata" className="video-rotate">
-              <source src="/images/video5.mp4" type="video/mp4"  />
-              Your browser does not support video.
-            </video>
-          </div>
-
+          <MemoryVideo
+            src="/images/video5.mp4"
+            className="portrait-video"
+          />
         </section>
 
         {/* 03 - VIDEO LEFT, WORDING RIGHT */}
         <section className="way-memory video-left">
-
           <div className="way-memory-text">
             <div className="way-section-heading">
               <h2>That excitement</h2>
@@ -120,41 +114,25 @@ function YouMakeYourWay() {
             </p>
           </div>
 
-          <div className="way-video portrait-video">
-            <video controls playsInline preload="metadata">
-              <source src="/images/video4.mp4" type="video/mp4" />
-              Your browser does not support video.
-            </video>
-          </div>
-
+          <MemoryVideo
+            src="/images/video4.mp4"
+            className="portrait-video"
+          />
         </section>
 
-        {/* 04 - WORDING LEFT, LANDSCAPE VIDEO RIGHT */}
-        <section className="way-memory video-right outing-memory">
-
+        {/* 04 - LANDSCAPE VIDEO WITH WORDING ABOVE AND BELOW */}
+        <section className="way-memory outing-memory">
           <div className="way-memory-text">
             <div className="way-section-heading">
-                <br></br>
-                <br>
-                </br>
-                <br></br>
               <h2>One more outing?</h2>
-              <br></br>
-              <br/>
-              <br/>
             </div>
 
-         
+            <MemoryVideo
+              src="/images/video6.mp4"
+              className="landscape-video"
+            />
 
-          <div className="way-video landscape-video">
-            <video controls playsInline preload="metadata">
-              <source src="/images/video6.mp4" type="video/mp4" />
-              Your browser does not support video.
-            </video>
-          </div>
-          <br></br>
-          <br></br>
-             <h3 className="way-highlight">
+            <h3 className="way-highlight">
               You always want to take me somewhere.
             </h3>
 
@@ -163,12 +141,10 @@ function YouMakeYourWay() {
               It's about getting to spend more time together.
             </p>
           </div>
-
         </section>
 
         {/* ENDING */}
         <section className="way-ending">
-
           <img src={sunflower} alt="" />
 
           <h2>I hope you know...</h2>
@@ -189,17 +165,8 @@ function YouMakeYourWay() {
           <p className="way-ending-final">
             And I hope you never stop finding reasons to come see me. ♡
           </p>
-
         </section>
-
       </div>
-
-    
-
-      <p className="way-footer-note">
-        A LITTLE WORLD THAT WILL ALWAYS BE YOURS
-      </p>
-
     </main>
   );
 }
