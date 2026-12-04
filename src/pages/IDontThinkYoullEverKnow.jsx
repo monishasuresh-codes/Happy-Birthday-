@@ -61,9 +61,6 @@ function IDontThinkYoullEverKnow() {
             </p>
             <br/>
 
-                      <div className="final-section-heading">
-            <h5>Maybe you don't notice it, but your  <br/> absence has a way of making  <br/> ordinary days feel a little different. ♡</h5>
-          </div>
 
           </div>
         </section>
