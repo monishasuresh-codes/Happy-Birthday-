@@ -28,7 +28,7 @@ function YouJustGetMe() {
           <p className="you-eyebrow">A COLLECTION OF LITTLE THINGS</p>
 
           <h1>
-            You Just <em>Get Me.</em>
+            You Make Me Feel <em> Important.</em>
           </h1>
 
           <p className="you-intro-text">

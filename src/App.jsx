@@ -10,6 +10,9 @@ import Garden from "./pages/Garden";
 import Beginning from "./pages/Beginning";
 import YouJustGetMe from "./pages/YouJustGetMe";
 import YouMakeYourWay from "./pages/YouMakeYourWay";
+import YouListenToAllMyBlablabla from "./pages/YouListenToAllMyBlablabla";
+
+import ScrollToTop from "./components/ScrollToTop";
 
 function App() {
   const location = useLocation();
@@ -22,12 +25,32 @@ function App() {
 
     "/you-just-get-me": {
       previous: { path: "/beginning", label: "Previous Memory" },
-      next: { path: "/you-make-your-way", label: "Next Memory" },
+      next: {
+        path: "/you-listen-to-all-my-blablabla",
+        label: "Next Memory",
+      },
+    },
+
+    "/you-listen-to-all-my-blablabla": {
+      previous: {
+        path: "/you-just-get-me",
+        label: "Previous Memory",
+      },
+      next: {
+        path: "/you-make-your-way",
+        label: "Next Memory",
+      },
     },
 
     "/you-make-your-way": {
-      previous: { path: "/you-just-get-me", label: "Previous Memory" },
-      next: { path: "/garden", label: "Back to Garden" },
+      previous: {
+        path: "/you-listen-to-all-my-blablabla",
+        label: "Previous Memory",
+      },
+      next: {
+        path: "/garden",
+        label: "Back to Garden",
+      },
     },
   };
 
@@ -35,6 +58,7 @@ function App() {
 
   return (
     <>
+      <ScrollToTop />
       <Navbar />
 
       <Routes>
@@ -42,7 +66,16 @@ function App() {
         <Route path="/garden" element={<Garden />} />
         <Route path="/beginning" element={<Beginning />} />
         <Route path="/you-just-get-me" element={<YouJustGetMe />} />
-        <Route path="/you-make-your-way" element={<YouMakeYourWay />} />
+
+        <Route
+          path="/you-listen-to-all-my-blablabla"
+          element={<YouListenToAllMyBlablabla />}
+        />
+
+        <Route
+          path="/you-make-your-way"
+          element={<YouMakeYourWay />}
+        />
       </Routes>
 
       {currentNavigation && (

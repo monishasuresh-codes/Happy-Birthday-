@@ -1,0 +1,619 @@
+
+/* =========================================
+   PAGE BASE
+========================================= */
+
+.listen-page {
+  position: relative;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 0 6%;
+  background: #151513;
+  color: #f4ead8;
+  font-family: Georgia, serif;
+}
+
+.listen-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 950px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.listen-header {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 0;
+  border-bottom: 1px solid rgba(217, 173, 50, 0.2);
+}
+
+.listen-logo {
+  color: #d9ad32;
+  text-decoration: none;
+  font-size: 17px;
+  letter-spacing: 0.5px;
+}
+
+.listen-page-number {
+  color: #d9ad32;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+/* =========================================
+   SUNFLOWERS
+========================================= */
+
+.listen-flowers {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.listen-flower {
+  position: absolute;
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  opacity: 0.75;
+}
+
+.lf-one {
+  top: 170px;
+  left: 2%;
+  transform: rotate(-15deg);
+}
+
+.lf-two {
+  top: 650px;
+  right: 2%;
+  width: 65px;
+  transform: rotate(18deg);
+}
+
+.lf-three {
+  top: 1250px;
+  left: 1%;
+  width: 65px;
+  transform: rotate(12deg);
+}
+
+.lf-four {
+  top: 1850px;
+  right: 2%;
+  transform: rotate(-15deg);
+}
+
+.lf-five {
+  top: 2450px;
+  left: 3%;
+  width: 65px;
+  transform: rotate(20deg);
+}
+
+.lf-six {
+  top: 3000px;
+  right: 3%;
+  width: 70px;
+  transform: rotate(-10deg);
+}
+
+/* =========================================
+   INTRO
+========================================= */
+
+.listen-intro {
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 65px 15px 55px;
+}
+
+.listen-eyebrow {
+  color: #d9ad32;
+  font-size: 10px;
+  letter-spacing: 3px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.listen-intro h1 {
+  margin: 22px 0;
+  color: #f4ead8;
+  font-size: clamp(38px, 5.5vw, 60px);
+  font-weight: 400;
+  line-height: 1.2;
+}
+
+.listen-intro h1 em {
+  color: #d9ad32;
+  font-weight: 400;
+}
+
+.listen-intro-line {
+  margin: 8px 0;
+  font-size: 17px;
+  font-style: italic;
+  color: #f4ead8;
+}
+
+.listen-intro-subtitle {
+  max-width: 520px;
+  margin-top: 15px;
+  color: rgba(244, 234, 216, 0.7);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.listen-star {
+  margin-top: 30px;
+  color: #d9ad32;
+  font-size: 23px;
+}
+
+/* =========================================
+   COMMON MEMORY SECTION
+========================================= */
+
+.listen-memory {
+  position: relative;
+  padding: 65px 15px 80px;
+  border-top: 1px solid rgba(217, 173, 50, 0.25);
+}
+
+.listen-memory-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 35px;
+}
+
+.listen-number {
+  color: #d9ad32;
+  font-size: 35px;
+  font-style: italic;
+  line-height: 1;
+}
+
+.listen-label {
+  margin: 0 0 10px;
+  color: #d9ad32;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+}
+
+.listen-memory-heading h2 {
+  margin: 0;
+  color: #f4ead8;
+  font-size: clamp(21px, 3vw, 29px);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+/* =========================================
+   VIDEO + WORDING
+========================================= */
+
+.listen-video-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 65px;
+}
+
+.listen-video {
+  flex-shrink: 0;
+  overflow: hidden;
+  border: 1px solid rgba(217, 173, 50, 0.65);
+  border-radius: 5px;
+  background: #201f1b;
+  padding: 6px;
+}
+
+.portrait-listen-video {
+  width: min(300px, 38%);
+  aspect-ratio: 7 / 9;
+}
+
+.listen-video video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 3px;
+  background: #151513;
+}
+
+.listen-video-text {
+  flex: 1;
+  max-width: 420px;
+}
+
+.listen-small-heading {
+  margin-bottom: 16px;
+  color: #d9ad32;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.listen-video-text h3 {
+  margin: 0 0 22px;
+  color: #f4ead8;
+  font-size: clamp(21px, 3vw, 28px);
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.listen-video-text p {
+  color: rgba(244, 234, 216, 0.8);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.listen-video-text .listen-highlight {
+  margin-top: 22px;
+  color: #d9ad32;
+  font-style: italic;
+}
+
+/* =========================================
+   NO FILTER SECTION
+========================================= */
+
+.listen-no-filter {
+  padding: 80px 25px;
+  border-top: 1px solid rgba(217, 173, 50, 0.25);
+  text-align: center;
+}
+
+.listen-no-filter h2 {
+  margin: 25px 0 35px;
+  color: #f4ead8;
+  font-size: clamp(30px, 4.5vw, 43px);
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.listen-no-filter h2 em {
+  color: #d9ad32;
+  font-weight: 400;
+}
+
+.listen-paragraphs {
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.listen-paragraphs p {
+  margin: 18px 0;
+  color: rgba(244, 234, 216, 0.85);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.listen-no-filter-quote {
+  max-width: 560px;
+  margin: 40px auto 30px;
+  padding: 30px 20px;
+  border-top: 1px solid rgba(217, 173, 50, 0.4);
+  border-bottom: 1px solid rgba(217, 173, 50, 0.4);
+}
+
+.listen-no-filter-quote h3 {
+  margin: 0 0 12px;
+  color: #d9ad32;
+  font-size: 34px;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.listen-no-filter-quote p {
+  margin: 0;
+  color: #f4ead8;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.listen-no-filter-ending {
+  max-width: 560px;
+  margin: 0 auto;
+  color: rgba(244, 234, 216, 0.8);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   PATIENCE SECTION
+========================================= */
+
+.listen-patience {
+  padding: 70px 15px 85px;
+  border-top: 1px solid rgba(217, 173, 50, 0.25);
+}
+
+.listen-patience-card {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 42px 35px;
+  border: 1px solid rgba(217, 173, 50, 0.35);
+  border-radius: 5px;
+  text-align: center;
+  background: rgba(217, 173, 50, 0.035);
+}
+
+.listen-tamil-line {
+  margin: 0 0 10px;
+  color: #f4ead8;
+  font-size: 21px;
+  font-style: italic;
+}
+
+.listen-patience-card h3 {
+  margin: 0;
+  color: #d9ad32;
+  font-size: clamp(25px, 4vw, 36px);
+  font-weight: 400;
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.listen-divider-star {
+  display: block;
+  margin: 22px 0;
+  color: #d9ad32;
+  font-size: 20px;
+}
+
+.listen-patience-card p:not(.listen-tamil-line) {
+  max-width: 560px;
+  margin: 15px auto;
+  color: rgba(244, 234, 216, 0.82);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* =========================================
+   ENDING
+========================================= */
+
+.listen-ending {
+  padding: 65px 20px 75px;
+  border-top: 1px solid rgba(217, 173, 50, 0.25);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.listen-ending img {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.listen-ending h2 {
+  margin: 15px 0 20px;
+  color: #d9ad32;
+  font-size: clamp(30px, 4vw, 42px);
+  font-weight: 400;
+  font-style: italic;
+}
+
+.listen-ending-text {
+  max-width: 600px;
+  color: rgba(244, 234, 216, 0.85);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.listen-ending-highlight {
+  max-width: 580px;
+  margin-top: 28px;
+  color: #f4ead8;
+  font-size: 21px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.listen-heart {
+  margin-top: 12px;
+  color: #d9ad32;
+  font-size: 27px;
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.listen-footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin: 25px auto 20px;
+  flex-wrap: wrap;
+}
+
+.listen-nav-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 180px;
+  padding: 14px 24px;
+  border: 1px solid #d9ad32;
+  border-radius: 30px;
+  color: #f4ead8;
+  background: transparent;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.listen-nav-btn:hover {
+  background: #d9ad32;
+  color: #151513;
+  transform: translateY(-3px);
+}
+
+.listen-footer-note {
+  position: relative;
+  z-index: 2;
+  margin: 25px 0 15px;
+  padding-bottom: 10px;
+  color: #d9ad32;
+  font-size: 10px;
+  letter-spacing: 3px;
+  text-align: center;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 700px) {
+
+  .listen-page {
+    padding: 0 5%;
+  }
+
+  .listen-header {
+    padding: 22px 0;
+  }
+
+  .listen-logo {
+    font-size: 15px;
+  }
+
+  .listen-intro {
+    min-height: 370px;
+    padding: 55px 5px;
+  }
+
+  .listen-intro-line {
+    font-size: 15px;
+  }
+
+  .listen-intro-subtitle {
+    font-size: 13px;
+  }
+
+  .listen-memory {
+    padding: 55px 5px 65px;
+  }
+
+  .listen-memory-heading {
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .listen-number {
+    font-size: 29px;
+  }
+
+  .listen-video-row {
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  .portrait-listen-video {
+    width: min(320px, 90%);
+  }
+
+  .listen-video-text {
+    width: 100%;
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .listen-video-text h3 {
+    font-size: 23px;
+  }
+
+  .listen-video-text p {
+    font-size: 14px;
+  }
+
+  .listen-no-filter {
+    padding: 65px 8px;
+  }
+
+  .listen-no-filter h2 {
+    font-size: 30px;
+  }
+
+  .listen-paragraphs p {
+    font-size: 14px;
+  }
+
+  .listen-no-filter-quote h3 {
+    font-size: 29px;
+  }
+
+  .listen-patience {
+    padding: 60px 5px 65px;
+  }
+
+  .listen-patience-card {
+    padding: 30px 18px;
+  }
+
+  .listen-tamil-line {
+    font-size: 18px;
+  }
+
+  .listen-patience-card p:not(.listen-tamil-line) {
+    font-size: 14px;
+  }
+
+  .listen-ending {
+    padding: 55px 10px 65px;
+  }
+
+  .listen-ending-text {
+    font-size: 14px;
+  }
+
+  .listen-ending-highlight {
+    font-size: 18px;
+  }
+
+  .listen-footer {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .listen-nav-btn {
+    width: 220px;
+  }
+
+  .listen-flower {
+    width: 48px;
+    height: 48px;
+    opacity: 0.55;
+  }
+
+  .lf-two,
+  .lf-four,
+  .lf-six {
+    right: 0;
+  }
+}

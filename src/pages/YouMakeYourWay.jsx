@@ -25,7 +25,7 @@ function YouMakeYourWay() {
         <img src={sunflower} className="way-flower flower-three" alt="" />
         <img src={sunflower} className="way-flower flower-four" alt="" />
         <img src={sunflower} className="way-flower flower-five" alt="" />
-        <img src={sunflower} className="way-flower flower-seven" alt="" />
+        
       </div>
 
       <div className="way-content">
