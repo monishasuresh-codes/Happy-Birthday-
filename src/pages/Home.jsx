@@ -47,7 +47,7 @@ function Home() {
            </div>
 
           <Link to="/garden" className="enter-button">
-  Enter My Little World
+  See You Through My Eyes
   
 </Link>
 

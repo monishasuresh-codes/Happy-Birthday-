@@ -25,7 +25,7 @@ function Garden() {
         <h1>
           Welcome to
           <br />
-          <span>our little garden.</span>
+          <span> A Little Place Filled With You.</span>
         </h1>
 
         <p className="garden-intro">
