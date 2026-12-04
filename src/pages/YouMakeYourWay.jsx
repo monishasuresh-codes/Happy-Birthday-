@@ -16,17 +16,11 @@ function YouMakeYourWay() {
         <img src={sunflower} className="way-flower flower-three" alt="" />
         <img src={sunflower} className="way-flower flower-four" alt="" />
         <img src={sunflower} className="way-flower flower-five" alt="" />
-        <img src={sunflower} className="way-flower flower-six" alt="" />
+        
         <img src={sunflower} className="way-flower flower-seven" alt="" />
       </div>
 
-      {/* Header */}
-      <header className="way-header">
-        <Link to="/" className="way-logo">
-          A Place Called You.
-        </Link>
-        <span className="way-page-number">03/</span>
-      </header>
+      
 
       <div className="way-content">
 
@@ -200,20 +194,7 @@ function YouMakeYourWay() {
 
       </div>
 
-      {/* FOOTER */}
-      <footer className="way-footer">
-        <div className="footer-butt">
-
-        <Link to="/you-just-get-me" className="way-nav-btn">
-          Back
-        </Link>
-
-        <Link to="/garden" className="way-nav-btn">
-          Next
-        </Link>
-        </div>
-
-      </footer>
+    
 
       <p className="way-footer-note">
         A LITTLE WORLD THAT WILL ALWAYS BE YOURS

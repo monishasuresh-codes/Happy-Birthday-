@@ -20,16 +20,9 @@ function Beginning() {
   <img src="/images/sunflower2.png" className="scatter flower-j" alt="" />
 </div>
 
-      {/* Header */}
-      <header className="beginning-header">
-        <Link to="/garden" className="beginning-logo">
-          A Place Called You
-        </Link>
+     
 
-        <span className="beginning-number">
-          01 / 
-        </span>
-      </header>
+       
 
       {/* Memory content */}
       <main className="beginning-content">
@@ -131,17 +124,7 @@ function Beginning() {
 
       </main>
 
-      {/* Footer */}
      
-<footer className="beginning-footer">
-  <Link to="/garden" className="footer-nav-btn back-btn">
-    Back 
-  </Link>
-
-  <Link to="/you-just-get-me" className="footer-nav-btn next-btn">
-    Next 
-  </Link>
-</footer>
 
 
     </div>

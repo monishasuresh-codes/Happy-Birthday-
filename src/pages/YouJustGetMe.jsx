@@ -19,13 +19,7 @@ function YouJustGetMe() {
         <img src={sunflower} className="you-flower flower-six" />
       </div>
 
-      {/* Page heading */}
-      <header className="you-header">
-        <Link to="/" className="you-logo">
-          A Place Called You.
-        </Link>
-        <span className="you-page-number">02/</span>
-      </header>
+      
 
       <div className="you-content">
 
@@ -176,18 +170,6 @@ remain just things I wish for.
 
       </div>
 
-      {/* Navigation */}
-      <footer className="you-footer">
-        <div className="footer-button">
-        <Link to="/beginning" className="you-nav-btn">
-           Back
-        </Link>
-
-        <Link to="/you-make-your-way" className="you-nav-btn">
-          Next
-        </Link>
-        </div>
-      </footer>
 
       <p className="you-footer-note">
         A LITTLE WORLD THAT WILL ALWAYS BE YOURS

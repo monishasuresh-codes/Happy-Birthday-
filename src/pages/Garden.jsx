@@ -14,11 +14,7 @@ function Garden() {
 />
 
 
-      <header className="garden-header">
-        <Link to="/" className="garden-logo">
-          A Place Called You.
-        </Link>
-      </header>
+      
 
       <main className="garden-welcome">
 
