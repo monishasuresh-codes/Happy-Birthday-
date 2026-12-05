@@ -123,9 +123,7 @@ function YouMakeYourWay() {
         {/* 04 - LANDSCAPE VIDEO WITH WORDING ABOVE AND BELOW */}
         <section className="way-memory outing-memory">
           <div className="way-memory-text">
-            <div className="way-section-heading">
-              <h2>One more outing?</h2>
-            </div>
+            
 
             <MemoryVideo
               src="/images/video6.mp4"
@@ -133,12 +131,11 @@ function YouMakeYourWay() {
             />
 
             <h3 className="way-highlight">
-              You always want to take me somewhere.
-            </h3>
+How Special I Am When You Travelled All This Way Just to Take Me Out.            </h3>
 
             <p className="way-caption">
               It's never just about where we go.
-              It's about getting to spend more time together.
+              It's about its about having you with me.
             </p>
           </div>
         </section>
@@ -150,7 +147,7 @@ function YouMakeYourWay() {
           <h2>I hope you know...</h2>
 
           <p className="way-ending-highlight">
-            I notice every effort.
+            I Love every efforts of You.
           </p>
 
           <p className="way-ending-text">

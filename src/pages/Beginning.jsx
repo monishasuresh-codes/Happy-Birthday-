@@ -43,8 +43,6 @@ function Beginning() {
           <p>
             We were in the same class.
             <br />
-            In the same friend group.
-            <br />
             Around each other for so long.
           </p>
 
@@ -81,13 +79,12 @@ function Beginning() {
 <section className="chennai-section">
   <div className="journey-card">
 
-    <span className="journey-number">A LITTLE TWIST OF FATE</span>
 
     <h2>SOMETIMES, LIFE HAS ITS OWN PLANS</h2>
 
     <div className="journey-thought">
       <p>Maybe Chennai wasn't</p>
-      <p>my favourite decision.</p>
+      <p>my favourite decision for some reasons.</p>
     </div>
 
     <div className="journey-divider">✦ ───────── ✦</div>

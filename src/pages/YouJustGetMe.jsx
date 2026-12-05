@@ -51,18 +51,17 @@ remain just things I wish for.
           <div className="letter-gallery">
             <figure className="you-photo photo-tilt-left">
               <img
-                src="/images/birthday-letter.jpg"
+                src="/images/image4.jpeg"
                 alt="The birthday letter"
               />
-              <figcaption>the birthday letter</figcaption>
+              
             </figure>
 
             <figure className="you-photo photo-tilt-right">
               <img
-                src="/images/college-ending-letter.jpg"
+                src="/images/image3.jpeg"
                 alt="The letter from the end of college"
               />
-              <figcaption>the one before we left</figcaption>
             </figure>
           </div>
         </section>
@@ -171,9 +170,7 @@ remain just things I wish for.
       </div>
 
 
-      <p className="you-footer-note">
-        A LITTLE WORLD THAT WILL ALWAYS BE YOURS
-      </p>
+      
 
     </main>
   );

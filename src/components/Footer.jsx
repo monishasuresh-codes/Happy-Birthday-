@@ -6,12 +6,13 @@ import "./Footer.css";
 function Footer({ previous, next }) {
   return (
     <footer className="site-footer">
+     
 
       <div className="site-footer-buttons">
 
         {previous ? (
           <Link to={previous.path} className="footer-btn">
-            ← {previous.label}
+            {previous.label}
           </Link>
         ) : (
           <span />
@@ -19,7 +20,7 @@ function Footer({ previous, next }) {
 
         {next ? (
           <Link to={next.path} className="footer-btn">
-            {next.label} →
+            {next.label} 
           </Link>
         ) : (
           <span />
@@ -27,9 +28,7 @@ function Footer({ previous, next }) {
 
       </div>
 
-      <p className="site-footer-note">
-        A LITTLE WORLD THAT WILL ALWAYS BE YOURS
-      </p>
+      
 
     </footer>
   );

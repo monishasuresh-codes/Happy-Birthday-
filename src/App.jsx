@@ -24,88 +24,88 @@ function App() {
     "/beginning": {
       previous: {
         path: "/garden",
-        label: "Back to Garden",
+        label: "Back",
       },
       next: {
         path: "/you-just-get-me",
-        label: "Next Memory",
+        label: "Next",
       },
     },
 
     "/you-just-get-me": {
       previous: {
         path: "/beginning",
-        label: "Previous Memory",
+        label: "Back",
       },
       next: {
         path: "/you-listen-to-all-my-blablabla",
-        label: "Next Memory",
+        label: "Next",
       },
     },
 
     "/you-listen-to-all-my-blablabla": {
       previous: {
         path: "/you-just-get-me",
-        label: "Previous Memory",
+        label: "Back",
       },
       next: {
         path: "/you-make-your-way",
-        label: "Next Memory",
+        label: "Next",
       },
     },
 
     "/you-make-your-way": {
       previous: {
         path: "/you-listen-to-all-my-blablabla",
-        label: "Previous Memory",
+        label: "Back",
       },
       next: {
         path: "/somewhere-between-every-goodbye-and-hello",
-        label: "Next Memory",
+        label: "Next",
       },
     },
 
     "/somewhere-between-every-goodbye-and-hello": {
       previous: {
         path: "/you-make-your-way",
-        label: "Previous Memory",
+        label: "Back",
       },
       next: {
         path: "/i-dont-think-youll-ever-know",
-        label: "Next Memory",
+        label: "Next",
       },
     },
 
     "/i-dont-think-youll-ever-know": {
       previous: {
         path: "/somewhere-between-every-goodbye-and-hello",
-        label: "Previous Memory",
+        label: "Back",
       },
       next: {
         path: "/my-first-daughter",
-        label: "Next Memory",
+        label: "Next",
       },
     },
 
     "/my-first-daughter": {
       previous: {
         path: "/i-dont-think-youll-ever-know",
-        label: "Previous Memory",
+        label: "Back",
       },
       next: {
         path: "/you-are-my-home",
-        label: "Next Memory",
+        label: "Next",
       },
     },
 
     "/you-are-my-home": {
       previous: {
         path: "/my-first-daughter",
-        label: "Previous Memory",
+        label: "Back",
       },
       next: {
         path: "/garden",
-        label: "Back to Garden",
+        label: "Exit",
       },
     },
   };

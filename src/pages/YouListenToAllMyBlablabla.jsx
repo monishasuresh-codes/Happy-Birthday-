@@ -41,7 +41,7 @@ function YouListenToAllMyBlablabla() {
           </p>
 
           <p className="listen-intro-subtitle">
-            Some people make you think before you speak.
+            Some people make me think before I speak.
             With you, I never have to.
           </p>
 
@@ -136,10 +136,11 @@ function YouListenToAllMyBlablabla() {
 
           <div className="listen-no-filter-quote">
             <h3>I can just be me.</h3>
-            <p>No filter. No pretending. No holding back.</p>
+            <p> </p>
           </div>
 
           <p className="listen-no-filter-ending">
+           when i am with you there is no need for me to be fake just being me is more comfortable around you,
             Because around you, I don't feel the need
             to be someone else.
           </p>
@@ -221,9 +222,7 @@ function YouListenToAllMyBlablabla() {
 
      
 
-      <p className="listen-footer-note">
-        A LITTLE WORLD THAT WILL ALWAYS BE YOURS
-      </p>
+    
 
     </main>
   );

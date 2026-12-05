@@ -43,7 +43,7 @@ function IDontThinkYoullEverKnow() {
 
             <div className="final-photo final-photo-wide">
               <img
-                src="/images/final-life-together.jpg"
+                src="/images/image7.jpeg"
                 alt="A favourite memory together"
               />
             </div>
@@ -73,7 +73,7 @@ function IDontThinkYoullEverKnow() {
 
             <div className="final-photo final-photo-wide">
               <img
-                src="/images/final-life-changes.jpg"
+                src="/images/image6.jpeg"
                 alt="A memory of us together"
               />
             </div>
@@ -86,16 +86,10 @@ function IDontThinkYoullEverKnow() {
             </p>
 
             <p>
-              But I hope we never become those people who only catch up
-              once in a while. I still want to hear all your little
-              stories, know about your days and be part of your ordinary
-              moments.
+But I hope these busier days won't make us strangers to each other.              
             </p>
 
-            <p className="final-highlight">
-              I don't mind how much life changes, as long as we don't
-              lose this. ♡
-            </p>
+          
           </div>
         </section>
 
@@ -109,7 +103,7 @@ function IDontThinkYoullEverKnow() {
 
             <div className="final-photo final-photo-wide">
               <img
-                src="/images/final-always-here.jpg"
+                src="/images/image5.jpeg"
                 alt="A special memory together"
               />
             </div>

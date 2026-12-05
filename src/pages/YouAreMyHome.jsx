@@ -86,12 +86,7 @@ function YouAreMyHome() {
               I'm okay all the time.
             </p>
 
-            <p>
-              I hope I've made you feel the same way.
-              I hope you know you can come to me with
-              every little thing, without wondering
-              whether you're too much.
-            </p>
+         
           </div>
         </section>
 
@@ -123,7 +118,6 @@ function YouAreMyHome() {
         <section className="home-promise">
 
           <p className="home-promise-label">
-            A PROMISE FROM ME TO YOU
           </p>
 
           <h2>Whenever life gets hard...</h2>

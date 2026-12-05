@@ -150,8 +150,7 @@ function SomewhereBetweenEveryGoodbyeAndHello() {
 
           <p>
             Maybe I don't say "don't go" enough,
-            but I hope you know that a part of me
-            always wants a little more time with you. ♡
+            but a part me always wanted to say you "Stay With Me". ♡
           </p>
 
         </section>

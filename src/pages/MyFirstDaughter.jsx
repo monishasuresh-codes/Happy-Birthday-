@@ -42,19 +42,18 @@ function MyFirstDaughter() {
         {/* SECTION 01 */}
         <section className="daughter-section">
           <div className="daughter-section-label">
-             WHAT YOU ARE TO ME
           </div>
 
 
           <div className="daughter-section-body">
             <p>
-              I don't know how other people see our bond,
+              I don't know how other people see us,
               and honestly, I don't care how they choose
               to label it.
             </p>
 
             <p>
-              But when I look at you, I see my daughter.
+              But when I look at you, I see you as my daughter.
               Not because I have to explain it to anyone,
               but because that's genuinely how I feel
               about you.
@@ -70,8 +69,7 @@ function MyFirstDaughter() {
 
           <div className="daughter-section-body">
             <p>
-              You are my first daughter, and you'll always
-              have that place in my heart. Even if someday
+              You are my first daughter. Even if someday
               I have a daughter of my own, that won't
               change what you mean to me.
             </p>
@@ -93,13 +91,7 @@ function MyFirstDaughter() {
           />
           
 
-          <h2>My first daughter.</h2>
-          <h3>My forever first. ♡</h3>
-
-          <p>
-            You don't have to understand how much this
-            bond means to me. Just know that it does.
-          </p>
+         
 
         
         </section>
